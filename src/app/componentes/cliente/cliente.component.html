@@ -1,0 +1,11 @@
+<h1>Lista de clientes</h1> 
+<ng-template #datos>
+<div *ngFor="let cliente of clientes"> 
+    <span class="id">{{cliente.id}} </span> 
+    
+    <span class="nombre">
+         <a [routerLink]="['../detalleCliente',cliente.id]" >{{cliente.nombre}}</a>
+     </span> 
+    </div>
+     <router-outlet></router-outlet
+

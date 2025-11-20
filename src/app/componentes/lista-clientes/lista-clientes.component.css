@@ -1,0 +1,9 @@
+div span { 
+    display: inline-block; 
+} 
+div span.id {
+     width:  20px;
+     }
+ div span.nombre { 
+    width:  200px; 
+}

@@ -1,0 +1,16 @@
+<h1>Cars</h1>
+<form>
+  Marca: <input type="text" [(ngModel)]="marca"><br>
+  Color : <input type="text" [(ngModel)]="color"><br>
+  Precio: <input type="number" [(ngModel)]="precio"><br>
+  Año: <input type="date" [(ngModel)]="anio"><br>
+  <button type="button" (click)="anadirCar()">Añadir coche</button>
+</form>
+
+<div id="container">
+  <div *ngFor="let car of cars; let i = index">
+    {{ car.marca }} {{ car.color }} {{ car.precio }} {{ car.anio }}
+    <button type="button" (click)="borrarCar(i)">Borrar</button>
+    <button type="button" (click)="editarCar(i)">Modificar</button>
+  </div>
+</div>

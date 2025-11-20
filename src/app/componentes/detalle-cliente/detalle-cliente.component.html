@@ -1,0 +1,9 @@
+<h2>Detalle del Cliente</h2>
+<div *ngIf="cliente">
+  <p>ID: {{ cliente.id }}</p>
+  <p>Nombre: {{ cliente.nombre }}</p>
+  <p>Email: {{ cliente.email }}</p>
+</div>
+<div *ngIf="!cliente">
+  <p>Cliente no encontrado.</p>
+</div>
